@@ -1,0 +1,14 @@
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\bin\Debug\net10.0\SegundoTrabajoPractico.exe
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\bin\Debug\net10.0\SegundoTrabajoPractico.deps.json
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\bin\Debug\net10.0\SegundoTrabajoPractico.runtimeconfig.json
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\bin\Debug\net10.0\SegundoTrabajoPractico.dll
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\bin\Debug\net10.0\SegundoTrabajoPractico.pdb
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\obj\Debug\net10.0\SegundoTrabajoPractico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\obj\Debug\net10.0\SegundoTrabajoPractico.AssemblyInfoInputs.cache
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\obj\Debug\net10.0\SegundoTrabajoPractico.AssemblyInfo.cs
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\obj\Debug\net10.0\SegundoTrabajoPractico.csproj.CoreCompileInputs.cache
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\obj\Debug\net10.0\SegundoTrabajoPractico.dll
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\obj\Debug\net10.0\refint\SegundoTrabajoPractico.dll
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\obj\Debug\net10.0\SegundoTrabajoPractico.pdb
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\obj\Debug\net10.0\SegundoTrabajoPractico.genruntimeconfig.cache
+C:\Users\Aaron\Desktop\SegundoTrabajoPractico\obj\Debug\net10.0\ref\SegundoTrabajoPractico.dll
